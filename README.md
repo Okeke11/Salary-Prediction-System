@@ -1,5 +1,7 @@
 # Salary Prediction System 💰
 
+## LIVE @ [Salary Prediction System 1](https://salary-prediction-system1.streamlit.app/)
+
 ## Overview
 This project is a Machine Learning pipeline built with Python and `scikit-learn` that predicts an employee's expected salary based on their demographic and professional background. It uses a **Random Forest Regressor** trained on a real-world dataset to provide highly accurate compensation estimates.
 
